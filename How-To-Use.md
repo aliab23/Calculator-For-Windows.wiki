@@ -1,4 +1,4 @@
-Step 1: Click Latest Realese Under "Realese" Text
+Step 1: Click Latest Release Under "Releases" Text
 
 Step 2: Click Asset Drop-down
 
